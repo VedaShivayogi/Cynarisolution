@@ -3,7 +3,7 @@
 # ## FinWise Lending - Credit Risk Project
 #
 # **Deliverables in this notebook:**
-# 1. Train the primary/champion model (XGBoost) with **3 hyperparameter
+# 1. Train the primary/champion model (XGBoost) with **3 hyperparameter.
 #    configurations** (satisfies the "at least 2" requirement with margin).
 # 2. Log every experiment (params, metrics, model, plots) to **MLflow**.
 # 3. Compare all configs against each other AND against the Checkpoint 2
