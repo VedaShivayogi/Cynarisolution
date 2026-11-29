@@ -1,4 +1,4 @@
-# %% [markdown]
+# %% [markdown].
 # # Checkpoint 3: Core Model + Experimentation
 # ## FinWise Lending - Credit Risk Project
 #
