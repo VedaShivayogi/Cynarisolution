@@ -1,6 +1,6 @@
 [![CI](https://github.com/VedaShivayogi/Cynarisolution/actions/workflows/ci.yml/badge.svg)](https://github.com/VedaShivayogi/Cynarisolution/actions/workflows/ci.yml)
 
-# FinWise Lending — Credit Risk Project
+# FinWise Lending — Credit Risk Projec
 ## Checkpoint 2 (Week 3): Data Pipeline + Baseline Model
 
 This folder contains everything needed to run the data ingestion pipeline,
