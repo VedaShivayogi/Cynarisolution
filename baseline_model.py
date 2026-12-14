@@ -1,6 +1,6 @@
 # %% [markdown]
 # # Checkpoint 2 (Week 3): Data Pipeline + Baseline Model
-# ## FinWise Lending - Credit Risk Project
+# ## FinWise Lending - Credit Risk Project.
 #
 # **Deliverables in this notebook:**
 # 1. Run the full ingestion + preprocessing pipeline (`data_pipeline.py`)
