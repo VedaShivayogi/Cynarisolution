@@ -1,5 +1,5 @@
 """
-Load test for the FinWise API..
+Load test for the FinWise API...
 
     python loadtest/loadtest.py --client httpx        # realistic app-style client (heavy)   -> docs/loadtest_results_httpx.json
     python loadtest/loadtest.py --client lean         # raw-socket client, isolates the server  -> docs/loadtest_results_lean.json
